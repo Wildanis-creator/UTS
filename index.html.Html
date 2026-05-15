@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Responsive</title>
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background-color: #f4f4f4;
+            line-height: 1.6;
+        }
+
+        /* HEADER */
+        header{
+            background-color: #0077cc;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* CONTAINER */
+        .container{
+            width: 90%;
+            margin: 20px auto;
+        }
+
+        /* DESKRIPSI */
+        .deskripsi{
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+
+        /* FORM */
+        .form-section{
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+
+        .form-group{
+            margin-bottom: 15px;
+        }
+
+        label{
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        input{
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button{
+            background-color: #0077cc;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover{
+            background-color: #005fa3;
+        }
+
+        /* TABLE */
+        .table-section{
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            overflow-x: auto;
+        }
+
+        table{
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        table, th, td{
+            border: 1px solid #ccc;
+        }
+
+        th{
+            background-color: #0077cc;
+            color: white;
+        }
+
+        th, td{
+            padding: 12px;
+            text-align: center;
+        }
+
+        /* FOOTER */
+        footer{
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        /* RESPONSIVE */
+        @media(max-width: 768px){
+
+            header h1{
+                font-size: 24px;
+            }
+
+            table{
+                font-size: 14px;
+            }
+
+            button{
+                width: 100%;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Website Responsive</h1>
+        <p>Contoh Header Website</p>
+    </header>
+
+    <!-- CONTAINER -->
+    <div class="container">
+
+        <!-- DESKRIPSI -->
+        <section class="deskripsi">
+            <h2>Teks Deskriptif</h2>
+            <p>
+                Ini adalah contoh halaman website responsive menggunakan HTML dan CSS.
+                Halaman ini memiliki header, form input, tabel data, dan footer.
+                Tampilan website akan menyesuaikan ukuran layar desktop maupun mobile.
+            </p>
+        </section>
+
+        <!-- FORM -->
+        <section class="form-section">
+            <h2>Form Input Data</h2>
+
+            <form>
+                <div class="form-group">
+                    <label>Nama</label>
+                    <input type="text" placeholder="Masukkan nama">
+                </div>
+
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" placeholder="Masukkan email">
+                </div>
+
+                <div class="form-group">
+                    <label>No HP</label>
+                    <input type="text" placeholder="Masukkan nomor HP">
+                </div>
+
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+
+        <!-- TABLE -->
+        <section class="table-section">
+            <h2>Tabel Data</h2>
+
+            <table>
+                <tr>
+                    <th>No</th>
+                    <th>Nama</th>
+                    <th>Email</th>
+                    <th>No HP</th>
+                </tr>
+
+                <tr>
+                    <td>1</td>
+                    <td>Andi</td>
+                    <td>andi@gmail.com</td>
+                    <td>08123456789</td>
+                </tr>
+
+                <tr>
+                    <td>2</td>
+                    <td>Budi</td>
+                    <td>budi@gmail.com</td>
+                    <td>08987654321</td>
+                </tr>
+
+                <tr>
+                    <td>3</td>
+                    <td>Citra</td>
+                    <td>citra@gmail.com</td>
+                    <td>08222222222</td>
+                </tr>
+            </table>
+        </section>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Website Responsive - Dibuat dengan HTML & CSS</p>
+    </footer>
+
+</body>
+</html>
